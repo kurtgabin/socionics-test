@@ -5,6 +5,14 @@ window.TYPE_EXAMPLES = {
       "name": "Дон Кихот",
       "examples": [
         {
+          "id": 876,
+          "description": "Клим Жуков, Дон",
+          "url": "https://www.youtube.com/watch?v=SWfWwrWT4CM",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "SWfWwrWT4CM"
+        },
+        {
           "id": 857,
           "description": "Стив Возняк, Дон",
           "url": "https://www.youtube.com/watch?v=RTEEB0qjDR8",
@@ -268,6 +276,15 @@ window.TYPE_EXAMPLES = {
       "abbr": "СЭИ",
       "name": "Дюма",
       "examples": [
+        {
+          "id": 877,
+          "types": ["sle", "sei"],
+          "description": "Сергей Жуков (Жук), в гостях у Меньшовой (Дюма)",
+          "url": "https://www.youtube.com/watch?v=6Sxdug_Rd-w",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "6Sxdug_Rd-w"
+        },
         {
           "id": 854,
           "description": "Вольчек, основатель сети булочных, Дюм",
@@ -2090,6 +2107,15 @@ window.TYPE_EXAMPLES = {
       "name": "Жуков",
       "examples": [
         {
+          "id": 877,
+          "types": ["sle", "sei"],
+          "description": "Сергей Жуков (Жук), в гостях у Меньшовой (Дюма)",
+          "url": "https://www.youtube.com/watch?v=6Sxdug_Rd-w",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "6Sxdug_Rd-w"
+        },
+        {
           "id": 873,
           "description": "Жучка, рассказывает про Патрисию Каас и сотону",
           "url": "https://www.youtube.com/watch?v=a3TGIPEIPL4",
@@ -2440,6 +2466,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "ИЭИ",
       "name": "Есенин",
       "examples": [
+        {
+          "id": 879,
+          "description": "Роман Жуков, Есенин",
+          "url": "https://www.youtube.com/watch?v=axogQn5S_3g",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "axogQn5S_3g"
+        },
         {
           "id": 868,
           "description": "Эдуард Лимонов, Есенин",
@@ -3097,6 +3131,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "ИЛИ",
       "name": "Бальзак",
       "examples": [
+        {
+          "id": 875,
+          "description": "Георгий Жуков, Бальзак",
+          "url": "https://www.youtube.com/watch?v=gx-gI7pY42U",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "gx-gI7pY42U"
+        },
         {
           "id": 874,
           "description": "Дельфин",
