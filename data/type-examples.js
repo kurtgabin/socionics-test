@@ -5,6 +5,14 @@ window.TYPE_EXAMPLES = {
       "name": "Дон Кихот",
       "examples": [
         {
+          "id": 876,
+          "description": "Клим Жуков, Дон",
+          "url": "https://www.youtube.com/watch?v=SWfWwrWT4CM",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "SWfWwrWT4CM"
+        },
+        {
           "id": 857,
           "description": "Стив Возняк, Дон",
           "url": "https://www.youtube.com/watch?v=RTEEB0qjDR8",
@@ -3572,14 +3580,6 @@ window.TYPE_EXAMPLES = {
           "platform": "youtube",
           "youtube_kind": "video",
           "youtube_id": "GKrIOR-x3UQ"
-        },
-        {
-          "id": 876,
-          "description": "Клим Жуков, Дон",
-          "url": "https://www.youtube.com/watch?v=SWfWwrWT4CM",
-          "platform": "youtube",
-          "youtube_kind": "video",
-          "youtube_id": "SWfWwrWT4CM"
         },
         {
           "id": 871,
