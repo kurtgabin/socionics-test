@@ -3575,7 +3575,7 @@ window.TYPE_EXAMPLES = {
         },
         {
           "id": 876,
-          "description": "Клим Жуков, Джек",
+          "description": "Клим Жуков, Дон",
           "url": "https://www.youtube.com/watch?v=SWfWwrWT4CM",
           "platform": "youtube",
           "youtube_kind": "video",
