@@ -2115,6 +2115,14 @@ window.TYPE_EXAMPLES = {
       "name": "Жуков",
       "examples": [
         {
+          "id": 884,
+          "description": "Креосан, Жук",
+          "url": "https://www.youtube.com/watch?v=2NSChZmWE8o",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "2NSChZmWE8o"
+        },
+        {
           "id": 877,
           "types": ["sle", "sei"],
           "description": "Сергей Жуков (Жук), в гостях у Меньшовой (Дюма)",
@@ -3565,6 +3573,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "ЛИЭ",
       "name": "Джек Лондон",
       "examples": [
+        {
+          "id": 883,
+          "description": "Даня Крастер, Джек",
+          "url": "https://www.youtube.com/watch?v=GKrIOR-x3UQ",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "GKrIOR-x3UQ"
+        },
         {
           "id": 871,
           "description": "Осеннее обострение у Джека",
