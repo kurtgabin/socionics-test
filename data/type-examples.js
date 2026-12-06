@@ -637,6 +637,14 @@ window.TYPE_EXAMPLES = {
       "name": "Гюго",
       "examples": [
         {
+          "id": 882,
+          "description": "Гюго, про истеричек и синдром хоботка",
+          "url": "https://www.youtube.com/watch?v=0CyvOwCQ7b0",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "0CyvOwCQ7b0"
+        },
+        {
           "id": 866,
           "description": "Надя Грошева с Business FM, Гюгошка",
           "url": "https://www.youtube.com/watch?v=-Iium035dhk",
@@ -4522,6 +4530,14 @@ window.TYPE_EXAMPLES = {
       "name": "Штирлиц",
       "examples": [
         {
+          "id": 880,
+          "description": "Штирлиц, о том как побывал на собственных поминках",
+          "url": "https://www.youtube.com/watch?v=kRC4-Ou1XIw",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "kRC4-Ou1XIw"
+        },
+        {
           "id": 863,
           "description": "Кирилл Дмитриев, Штир",
           "url": "https://www.youtube.com/watch?v=54i7wNqMDHY",
@@ -5459,6 +5475,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "СЛИ",
       "name": "Габен",
       "examples": [
+        {
+          "id": 881,
+          "description": "Наталья Касперская, Габенка",
+          "url": "https://www.youtube.com/watch?v=eQ4XNLN0tt0",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "eQ4XNLN0tt0"
+        },
         {
           "id": 859,
           "description": "Михаил Евдокимов, Габ",
