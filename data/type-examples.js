@@ -5097,6 +5097,14 @@ window.TYPE_EXAMPLES = {
       "name": "Гексли",
       "examples": [
         {
+          "id": 885,
+          "description": "Гек, стендапер",
+          "url": "https://www.youtube.com/watch?v=IF9J9-Uu6J0",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "IF9J9-Uu6J0"
+        },
+        {
           "id": 851,
           "description": "Гечка, разъясняет котикам практику Верховного Суда",
           "url": "https://www.youtube.com/watch?v=0_KUp3Xi0fg",
