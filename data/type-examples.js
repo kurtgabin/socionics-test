@@ -1658,6 +1658,14 @@ window.TYPE_EXAMPLES = {
       "name": "Максим Горький",
       "examples": [
         {
+          "id": 887,
+          "description": "Максим, рассказывает про аудиофилов",
+          "url": "https://www.youtube.com/watch?v=98Rb80fCOD8",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "98Rb80fCOD8"
+        },
+        {
           "id": 870,
           "description": "Юнг, Максим",
           "url": "https://www.youtube.com/watch?v=YplT_X3JTSU",
@@ -5784,6 +5792,14 @@ window.TYPE_EXAMPLES = {
     "misc": {
       "name": "Разное",
       "examples": [
+        {
+          "id": 886,
+          "description": "Срочные новости от 1Ф",
+          "url": "https://www.youtube.com/watch?v=EVUHdjb7u0w",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "EVUHdjb7u0w"
+        },
         {
           "id": 806,
           "description": "Кот 3Э и лошадь 1Э",
