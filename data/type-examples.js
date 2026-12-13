@@ -637,6 +637,14 @@ window.TYPE_EXAMPLES = {
       "name": "Гюго",
       "examples": [
         {
+          "id": 888,
+          "description": "Высоцкий, Гюг",
+          "url": "https://www.youtube.com/watch?v=OBUyUyU3dl4",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "OBUyUyU3dl4"
+        },
+        {
           "id": 882,
           "description": "Гюго, про истеричек и синдром хоботка",
           "url": "https://www.youtube.com/watch?v=0CyvOwCQ7b0",
