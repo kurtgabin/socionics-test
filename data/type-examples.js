@@ -5,6 +5,15 @@ window.TYPE_EXAMPLES = {
       "name": "Дон Кихот",
       "examples": [
         {
+          "id": 889,
+          "types": ["ese", "ile"],
+          "description": "Основатели Яндекса, Сегалович и Волож, Гюг и Дон",
+          "url": "https://www.youtube.com/watch?v=HBTJkHVbmMI",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "HBTJkHVbmMI"
+        },
+        {
           "id": 876,
           "description": "Клим Жуков, Дон",
           "url": "https://www.youtube.com/watch?v=SWfWwrWT4CM",
@@ -637,6 +646,15 @@ window.TYPE_EXAMPLES = {
       "name": "Гюго",
       "examples": [
         {
+          "id": 889,
+          "types": ["ese", "ile"],
+          "description": "Основатели Яндекса, Сегалович и Волож, Гюг и Дон",
+          "url": "https://www.youtube.com/watch?v=HBTJkHVbmMI",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "HBTJkHVbmMI"
+        },
+        {
           "id": 888,
           "description": "Высоцкий, Гюг",
           "url": "https://www.youtube.com/watch?v=OBUyUyU3dl4",
@@ -1178,6 +1196,14 @@ window.TYPE_EXAMPLES = {
       "name": "Гамлет",
       "examples": [
         {
+          "id": 892,
+          "description": "Гамлет разрешил",
+          "url": "https://www.youtube.com/watch?v=1Ryyf4oNyCg",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "1Ryyf4oNyCg"
+        },
+        {
           "id": 865,
           "description": "Орлуша с Business FM, Гам 3Э",
           "url": "https://www.youtube.com/watch?v=pLGc0z-Pcl0",
@@ -1665,6 +1691,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "ЛСИ",
       "name": "Максим Горький",
       "examples": [
+        {
+          "id": 891,
+          "description": "Максим, филолог",
+          "url": "https://www.youtube.com/watch?v=vLFn4RZHUoY",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "vLFn4RZHUoY"
+        },
         {
           "id": 887,
           "description": "Максим, рассказывает про аудиофилов",
@@ -2499,6 +2533,14 @@ window.TYPE_EXAMPLES = {
       "name": "Есенин",
       "examples": [
         {
+          "id": 895,
+          "description": "Есенин, про нехорошую планету (и хорошего себя конечно)",
+          "url": "https://www.youtube.com/watch?v=PiD3BbdP-kY",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "PiD3BbdP-kY"
+        },
+        {
           "id": 879,
           "description": "Роман Жуков, Есенин",
           "url": "https://www.youtube.com/watch?v=axogQn5S_3g",
@@ -3164,6 +3206,14 @@ window.TYPE_EXAMPLES = {
       "name": "Бальзак",
       "examples": [
         {
+          "id": 896,
+          "description": "Балечка, про дружный коллектив",
+          "url": "https://www.youtube.com/watch?v=7Ok1rMSs9kk",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "7Ok1rMSs9kk"
+        },
+        {
           "id": 875,
           "description": "Георгий Жуков, Бальзак",
           "url": "https://www.youtube.com/watch?v=gx-gI7pY42U",
@@ -3589,6 +3639,30 @@ window.TYPE_EXAMPLES = {
       "abbr": "ЛИЭ",
       "name": "Джек Лондон",
       "examples": [
+        {
+          "id": 897,
+          "description": "Джек, зажрався",
+          "url": "https://www.youtube.com/watch?v=2oxDujWpg5k",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "2oxDujWpg5k"
+        },
+        {
+          "id": 894,
+          "description": "Джек, рассказывает про манускрипт Войнича",
+          "url": "https://www.youtube.com/watch?v=UKwACJzOh4Y",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "UKwACJzOh4Y"
+        },
+        {
+          "id": 893,
+          "description": "Джек, рассказывает как жить после установки ВПН",
+          "url": "https://www.youtube.com/watch?v=pj7aNNh4UmE",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "pj7aNNh4UmE"
+        },
         {
           "id": 883,
           "description": "Даня Крастер, Джек",
@@ -4561,6 +4635,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "ЛСЭ",
       "name": "Штирлиц",
       "examples": [
+        {
+          "id": 890,
+          "description": "Штирлиц, об урановых рудниках для самых маленьких",
+          "url": "https://www.youtube.com/watch?v=CxVYUfTl6lU",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "CxVYUfTl6lU"
+        },
         {
           "id": 880,
           "description": "Штирлиц, о том как побывал на собственных поминках",
