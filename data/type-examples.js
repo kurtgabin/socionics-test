@@ -5195,6 +5195,14 @@ window.TYPE_EXAMPLES = {
       "name": "Гексли",
       "examples": [
         {
+          "id": 906,
+          "description": "Губерман, Гек",
+          "url": "https://www.youtube.com/watch?v=AOxxWIcXLaE",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "AOxxWIcXLaE"
+        },
+        {
           "id": 885,
           "description": "Гек, стендапер",
           "url": "https://www.youtube.com/watch?v=IF9J9-Uu6J0",
