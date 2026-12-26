@@ -286,6 +286,22 @@ window.TYPE_EXAMPLES = {
       "name": "Дюма",
       "examples": [
         {
+          "id": 908,
+          "description": "Косарев, Дюма",
+          "url": "https://www.youtube.com/watch?v=VUv2RIJtuqU",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "VUv2RIJtuqU"
+        },
+        {
+          "id": 907,
+          "description": "Черепашка, Дюмашка",
+          "url": "https://www.youtube.com/watch?v=AfF-EJAajO8",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "AfF-EJAajO8"
+        },
+        {
           "id": 877,
           "types": ["sle", "sei"],
           "description": "Сергей Жуков (Жук), в гостях у Меньшовой (Дюма)",
