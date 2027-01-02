@@ -5,6 +5,14 @@ window.TYPE_EXAMPLES = {
       "name": "Дон Кихот",
       "examples": [
         {
+          "id": 920,
+          "description": "Шульман, рассказывает про оливье",
+          "url": "https://www.youtube.com/watch?v=CEYhzw99Ao8",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "CEYhzw99Ao8"
+        },
+        {
           "id": 889,
           "types": ["ese", "ile"],
           "description": "Основатели Яндекса, Сегалович и Волож, Гюг и Дон",
@@ -150,14 +158,6 @@ window.TYPE_EXAMPLES = {
           "youtube_id": "n2zH5f2gYgE"
         },
         {
-          "id": 393,
-          "description": "Дон, стендапер",
-          "url": "https://www.youtube.com/watch?v=ZKSSwFsT8OE",
-          "platform": "youtube",
-          "youtube_kind": "video",
-          "youtube_id": "ZKSSwFsT8OE"
-        },
-        {
           "id": 324,
           "description": "Александр Гуревич (Устами Младенца, Сто к Одному, Пойми Меня и др.), Дон",
           "url": "https://www.youtube.com/watch?v=LuojiTC-kJ4",
@@ -285,6 +285,15 @@ window.TYPE_EXAMPLES = {
       "abbr": "СЭИ",
       "name": "Дюма",
       "examples": [
+        {
+          "id": 910,
+          "types": ["sei", "sle"],
+          "description": "Дюма и Жучка, сажают помидоры",
+          "url": "https://www.youtube.com/shorts/6aXLf1l9W2s",
+          "platform": "youtube",
+          "youtube_kind": "short",
+          "youtube_id": "6aXLf1l9W2s"
+        },
         {
           "id": 908,
           "description": "Косарев, Дюма",
@@ -1708,6 +1717,22 @@ window.TYPE_EXAMPLES = {
       "name": "Максим Горький",
       "examples": [
         {
+          "id": 916,
+          "description": "Максимка, стендапер",
+          "url": "https://www.youtube.com/watch?v=PHEo9q1GNwk",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "PHEo9q1GNwk"
+        },
+        {
+          "id": 913,
+          "description": "Максимка, накрасилась и философствует",
+          "url": "https://www.youtube.com/watch?v=KezUqQm933s",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "KezUqQm933s"
+        },
+        {
           "id": 891,
           "description": "Максим, филолог",
           "url": "https://www.youtube.com/watch?v=vLFn4RZHUoY",
@@ -2181,6 +2206,31 @@ window.TYPE_EXAMPLES = {
       "name": "Жуков",
       "examples": [
         {
+          "id": 918,
+          "description": "Эльдар Рязанов, Жук",
+          "url": "https://www.youtube.com/watch?v=oZ4sHLXcveM",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "oZ4sHLXcveM"
+        },
+        {
+          "id": 914,
+          "description": "Жучка, преисполнилась",
+          "url": "https://www.youtube.com/watch?v=9-I9dOYuWaU",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "9-I9dOYuWaU"
+        },
+        {
+          "id": 910,
+          "types": ["sei", "sle"],
+          "description": "Дюма и Жучка, сажают помидоры",
+          "url": "https://www.youtube.com/shorts/6aXLf1l9W2s",
+          "platform": "youtube",
+          "youtube_kind": "short",
+          "youtube_id": "6aXLf1l9W2s"
+        },
+        {
           "id": 884,
           "description": "Креосан, Жук",
           "url": "https://www.youtube.com/watch?v=2NSChZmWE8o",
@@ -2548,6 +2598,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "ИЭИ",
       "name": "Есенин",
       "examples": [
+        {
+          "id": 919,
+          "description": "Гайдай, Есенин",
+          "url": "https://www.youtube.com/watch?v=VGID9Mbigpw",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "VGID9Mbigpw"
+        },
         {
           "id": 895,
           "description": "Есенин, про нехорошую планету (и хорошего себя конечно)",
@@ -2933,6 +2991,14 @@ window.TYPE_EXAMPLES = {
       "name": "Наполеон",
       "examples": [
         {
+          "id": 921,
+          "description": "Мигель Диас-Канес, президент Кубы, Нап",
+          "url": "https://www.youtube.com/watch?v=E7jurycw7uc",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "E7jurycw7uc"
+        },
+        {
           "id": 818,
           "description": "Сергей Галицкий, основатель сети магазинов Магнит, Нап",
           "url": "https://www.youtube.com/watch?v=FnHUG6e434k",
@@ -3221,6 +3287,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "ИЛИ",
       "name": "Бальзак",
       "examples": [
+        {
+          "id": 917,
+          "description": "Марков, Баль 3Э",
+          "url": "https://www.youtube.com/watch?v=y5W5PfYSJWI",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "y5W5PfYSJWI"
+        },
         {
           "id": 896,
           "description": "Балечка, про дружный коллектив",
@@ -3656,6 +3730,14 @@ window.TYPE_EXAMPLES = {
       "name": "Джек Лондон",
       "examples": [
         {
+          "id": 912,
+          "description": "Джек, стендапер",
+          "url": "https://www.youtube.com/watch?v=hdjBwdaMPfA",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "hdjBwdaMPfA"
+        },
+        {
           "id": 897,
           "description": "Джек, зажрався",
           "url": "https://www.youtube.com/watch?v=2oxDujWpg5k",
@@ -3702,6 +3784,22 @@ window.TYPE_EXAMPLES = {
           "platform": "youtube",
           "youtube_kind": "video",
           "youtube_id": "B_j4cVhVWJE"
+        },
+        {
+          "id": 830,
+          "description": "Юрий Гагарин, Джек",
+          "url": "https://www.youtube.com/watch?v=ANER8QGaMxE",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "ANER8QGaMxE"
+        },
+        {
+          "id": 829,
+          "description": "Юрий Гагарин, Джек",
+          "url": "https://www.youtube.com/watch?v=lTKoaY9H_Yw",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "lTKoaY9H_Yw"
         },
         {
           "id": 828,
@@ -4199,6 +4297,14 @@ window.TYPE_EXAMPLES = {
       "name": "Драйзер",
       "examples": [
         {
+          "id": 911,
+          "description": "Драй, стендапер",
+          "url": "https://www.youtube.com/watch?v=TwULvR-jbF0",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "TwULvR-jbF0"
+        },
+        {
           "id": 862,
           "description": "Владимир Мединский, Драй",
           "url": "https://www.youtube.com/watch?v=kS4tvVyZxds",
@@ -4651,6 +4757,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "ЛСЭ",
       "name": "Штирлиц",
       "examples": [
+        {
+          "id": 909,
+          "description": "Штир про Есенку",
+          "url": "https://www.youtube.com/watch?v=SoETrMIDg1A",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "SoETrMIDg1A"
+        },
         {
           "id": 890,
           "description": "Штирлиц, об урановых рудниках для самых маленьких",
@@ -5243,22 +5357,6 @@ window.TYPE_EXAMPLES = {
           "youtube_id": "UQ_2MwLrQ94"
         },
         {
-          "id": 830,
-          "description": "Юрий Гагарин, Гек",
-          "url": "https://www.youtube.com/watch?v=ANER8QGaMxE",
-          "platform": "youtube",
-          "youtube_kind": "video",
-          "youtube_id": "ANER8QGaMxE"
-        },
-        {
-          "id": 829,
-          "description": "Юрий Гагарин, Гек",
-          "url": "https://www.youtube.com/watch?v=lTKoaY9H_Yw",
-          "platform": "youtube",
-          "youtube_kind": "video",
-          "youtube_id": "lTKoaY9H_Yw"
-        },
-        {
           "id": 822,
           "types": ["lse", "iee"],
           "description": "Андрейсаныч Бахметьев, Штир, и Тимур Кизяков, Гек",
@@ -5621,6 +5719,14 @@ window.TYPE_EXAMPLES = {
       "abbr": "СЛИ",
       "name": "Габен",
       "examples": [
+        {
+          "id": 915,
+          "description": "Габенка, кошка Машка",
+          "url": "https://www.youtube.com/watch?v=hdLnKQWhZ58",
+          "platform": "youtube",
+          "youtube_kind": "video",
+          "youtube_id": "hdLnKQWhZ58"
+        },
         {
           "id": 881,
           "description": "Наталья Касперская, Габенка",
